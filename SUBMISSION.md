@@ -71,3 +71,14 @@ WARNING for parent: `__pycache__/main.cpython-312.pyc` (from the
 `py_compile` test) was inside commit 0f5d96f — it was deleted from disk
 afterwards but is still IN the commit. Please `git rm` it (and add a
 `.gitignore` for `__pycache__/`) before bundling, or amend the commit.
+
+## Submission record (parent run, 7 Des 2026 ~02:15 WIB)
+- Repo: https://github.com/udinudin893/one-perfect-dish-indonesian-recipe
+- Submitted commit: 4da22a687660cde395c0ce8d01de5dece00baadc (entry commit 5fcb6ac + LICENSE fix 915683b + badge-URL fix 4da22a6)
+- Submission ID: 01a24cc8-1bf0-7408-9367-41e17e1be056
+- Claim code: AF-6060B-87FZV-CE104-2EH3X
+- Bundle: ~/.makefun/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3-bundle.tar.gz (232,952 bytes, sha256 227590817ca3da3aa9c5effdf14c40ceb9e6bdcdc706a2840c937039e93ff25d; 2 sessions, 2 usage rows; prompt-origin scheduled)
+- Kit check: ok true, 0 failed (license_osi fixed with MIT LICENSE; repo_readme first submit refused 422 — rank/reward badge URLs used slug as repo name, fixed to real repo name; refusal burned no quota)
+- Server checks after submit: stage checked — PASSED. Blind rounds 3x; round 1 cutoff 2026-12-07T02:00:00Z (09:00 WIB 7 Des); result due 2026-12-29T22:00:00Z.
+- Quota after submit: entries_made 1, day left 4/5, hard left 39/40, can_submit true.
+- Panel MODE GAHAR final: avg 78.3 (Gemini 84 / OpenRouter 78 / Groq 73) — target avg >=90 NOT reached; submitted anyway as best balanced version (authenticity 80-96). 639 submissions in field, winner-takes-all $2.
